@@ -1,0 +1,2 @@
+# magazzino-vb
+esercitazione-vb
